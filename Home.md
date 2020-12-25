@@ -1,7 +1,1 @@
-Welcome to the PilgrimTravel wiki!  Testing web hook
-afgsdhgfjsgdja
-dfasd
-a
-fads
-fas
-sfsa
+a new wiki page added to test az functions
