@@ -1,1 +1,1 @@
-a new wiki page added to test az functionsdadasdasdasddadasdad
+test
